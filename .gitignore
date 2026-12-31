@@ -1,0 +1,5 @@
+# Repo công khai: chỉ hai tệp này được vào git. Tệp của từng bản thì đưa lên
+# mục Releases, không commit.
+/*
+!/.gitignore
+!/README.md
